@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="themeBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+    <div class="container">
+
+        <!-- Login Section -->
+        <div id="loginSection" class="card">
+            <h1>🎓 Online Quiz Management System</h1>
+
+            <div class="role-buttons">
+                <button onclick="showAdminLogin()">👨‍🏫 Quiz Setter</button>
+                <button onclick="showUserLogin()">👨‍🎓 Quiz Attender</button>
+            </div>
+        </div>
+
+        <!-- Admin Login -->
+        <div id="adminLogin" class="card hidden">
+            <h2>Admin Login</h2>
+
+            <input type="text" id="adminUser" placeholder="Username">
+
+            <input type="password" id="adminPass" placeholder="Password">
+
+            <button onclick="adminLogin()">Login</button>
+
+            <button class="backBtn" onclick="goHome()">Back</button>
+        </div>
+
+        <!-- User Login -->
+        <div id="userLogin" class="card hidden">
+            <h2>User Login</h2>
+
+            <input type="text" id="userName" placeholder="Enter Your Name">
+
+            <button onclick="startQuiz()">Start Quiz</button>
+
+            <button class="backBtn" onclick="goHome()">Back</button>
+        </div>
+
+        <!-- Admin Dashboard -->
+        <div id="adminDashboard" class="card hidden">
+
+            <h2>📚 Quiz Setter Dashboard</h2>
+
+            <input type="text" id="question" placeholder="Enter Question">
+
+            <input type="text" id="option1" placeholder="Option 1">
+
+            <input type="text" id="option2" placeholder="Option 2">
+
+            <input type="text" id="option3" placeholder="Option 3">
+
+            <input type="text" id="option4" placeholder="Option 4">
+
+            <select id="correctAnswer">
+                <option value="">Select Correct Answer</option>
+                <option value="0">Option 1</option>
+                <option value="1">Option 2</option>
+                <option value="2">Option 3</option>
+                <option value="3">Option 4</option>
+            </select>
+
+            <button onclick="addQuestion()">➕ Add Question</button>
+
+            <h3>Saved Questions</h3>
+
+            <div id="questionList"></div>
+
+            <button class="backBtn" onclick="logout()">Logout</button>
+
+        </div>
+
+        <!-- User Dashboard -->
+        <div id="quizSection" class="card hidden">
+
+            <div class="quiz-header">
+
+                <h2 id="welcomeUser"></h2>
+
+                <div id="timer">⏳ 30</div>
+
+            </div>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <h3 id="questionText"></h3>
+
+            <div id="optionsContainer"></div>
+
+            <button onclick="nextQuestion()">Next Question</button>
+
+        </div>
+
+        <!-- Result Section -->
+        <div id="resultSection" class="card hidden">
+
+            <h2>🏆 Quiz Result</h2>
+
+            <h3 id="scoreDisplay"></h3>
+
+            <h3 id="percentageDisplay"></h3>
+
+            <div id="answerReview"></div>
+
+            <button onclick="restartQuiz()">Restart Quiz</button>
+
+        </div>
+
+        <!-- Leaderboard -->
+        <div id="leaderboardSection" class="card hidden">
+
+            <h2>🥇 Leaderboard</h2>
+
+            <div id="leaderboard"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
