@@ -2,9 +2,12 @@
 
 A role-based online quiz platform developed using HTML, CSS, and JavaScript. The system allows administrators to create quizzes and users to attend quizzes, view scores, and review correct and incorrect answers.
 
+
 ## 🚀 Live Demo
 
-[Click Here to View Live Demo](https://mubeen575.github.io/online-quiz-management-system/)
+Visit the live project here:
+
+https://mubeen575.github.io/online-quiz-management-system/
 
 ## ✨ Features
 
